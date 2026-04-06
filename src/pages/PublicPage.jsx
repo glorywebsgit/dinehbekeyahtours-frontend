@@ -153,12 +153,12 @@ const PublicPage = () => {
           <script src="https://unpkg.com/lucide@latest"><\/script>
       </head>
       <body>
-          <header>${commonHeader}</header>
+          ${commonHeader}
           <main class="flex-grow">
             ${page.featured_image_url ? `<img src="${page.featured_image_url}" alt="${page.title}" class="w-full max-h-[400px] object-cover" />` : ''}
             ${pageContent}
           </main>
-          <footer>${commonFooter}</footer>
+          ${commonFooter}
           ${interactiveScript}
       </body>
       </html>
@@ -199,7 +199,7 @@ const PublicPage = () => {
           srcDoc={htmlContent}
           style={{ width: '100%', height: '100%', border: 'none' }}
           title={page.title || 'Page Preview'}
-          sandbox="allow-scripts allow-same-origin allow-popups allow-top-navigation-by-user-activation allow-popups-to-escape-sandbox"
+          sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-top-navigation-by-user-activation allow-popups-to-escape-sandbox" 
         />
       </div>
     </>
